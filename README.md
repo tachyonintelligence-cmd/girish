@@ -1,2 +1,5 @@
-# girish
-Digital visiting card — Girish [cb:2d67f090-3f09-4837-8127-b67fa7c1e0f8]
+# Girish — Digital Visiting Card
+
+Live site: https://tachyonintelligence-cmd.github.io/girish/
+
+Generated and published automatically by Digital Card Builder. Edit the card in the builder and republish rather than editing these files by hand.
